@@ -1,0 +1,147 @@
+
+.cliq-about-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 65px 0 70px;
+  background: #ededed;
+  box-sizing: border-box;
+}
+
+.cliq-about-content {
+  width: 78%;
+  max-width: 1370px;
+  margin: 0 auto;
+  padding: 45px 20px 55px;
+  background: #fff;
+  color: #222;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  line-height: 1.65;
+}
+
+.cliq-about-content h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 400;
+}
+
+.cliq-about-content h3 {
+  margin: 8px 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.cliq-about-content p {
+  margin: 5px 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.cliq-about-content ul {
+  margin: 5px 0 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.cliq-about-content li {
+  margin: 3px 0;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.cliq-about-content li::before {
+  content: "• ";
+}
+
+.cliq-about-content .cliq-about-spaced {
+  margin-top: 38px;
+}
+
+.cliq-about-content .cliq-about-last {
+  margin-top: 38px;
+}
+
+.cliq-about-divider {
+  width: 78%;
+  max-width: 1370px;
+  margin: 48px auto 95px;
+  border-top: 1px solid #aaa;
+}
+
+.cliq-about-support {
+  width: 78%;
+  max-width: 1370px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.cliq-about-support-card {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: #fff;
+  color: #222;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+.cliq-about-support-card svg {
+  width: 35px;
+  height: 35px;
+  color: #ed174c;
+  stroke-width: 1.6;
+}
+
+.cliq-about-support-card span {
+  font-size: 23px;
+  font-weight: 400;
+}
+
+.cliq-about-support-card:hover {
+  background: #fafafa;
+}
+
+@media (max-width: 768px) {
+  .cliq-about-page {
+    padding: 25px 0 40px;
+  }
+
+  .cliq-about-content,
+  .cliq-about-divider,
+  .cliq-about-support {
+    width: 92%;
+  }
+
+  .cliq-about-content {
+    padding: 25px 18px;
+  }
+
+  .cliq-about-content p,
+  .cliq-about-content li {
+    font-size: 14px;
+  }
+
+  .cliq-about-divider {
+    margin: 35px auto 40px;
+  }
+
+  .cliq-about-support {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .cliq-about-support-card {
+    min-height: 140px;
+  }
+
+  .cliq-about-support-card span {
+    font-size: 20px;
+  }
+}
+

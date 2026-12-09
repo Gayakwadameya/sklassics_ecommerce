@@ -1,0 +1,430 @@
+.asc-react{max-width:1500px;margin:0 auto;min-height:70vh;padding:30px 22px 70px;color:#302226;background:#fbf7f1}.asc-react-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.asc-react-eyebrow{font-weight:800;font-size:12px;letter-spacing:.16em;color:#a17728}.asc-react h1{margin:6px 0;color:#751f2b;font-size:clamp(25px,3vw,36px)}.asc-react-heading p{color:#74696e}.asc-react-links{display:flex;gap:8px;flex-wrap:wrap}.asc-react-links a{background:#fff;text-decoration:none;color:#751f2b;border:1px solid #dcc9b1;border-radius:9px;padding:11px;font-weight:750}.asc-react-links a.active{background:#751f2b;color:#fff}.asc-react-links b{padding-left:5px}.asc-react-toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:25px 0 16px}.asc-react-toolbar input{flex:1;min-width:220px}.asc-react-toolbar input,.asc-react-toolbar select,.asc-react-detail :is(select,textarea){border:1px solid #d9cbbc;background:#fff;border-radius:8px;padding:11px;color:#302226}.asc-react-toolbar button,.asc-react-table-scroll button{padding:10px 12px;color:#751f2b;background:#fff;border:1px solid #751f2b;border-radius:8px;cursor:pointer}.asc-react-panel{border:1px solid #e3d6c8;border-radius:16px;overflow:hidden;background:white}.asc-react-table-scroll{overflow-x:auto}.asc-react table{width:100%;border-collapse:collapse;min-width:750px}.asc-react th{padding:15px;background:#f6ecdf;text-align:left;color:#751f2b}.asc-react td{padding:14px;border-bottom:1px solid #eee7e0}.asc-react td small{display:block;color:#776b71;margin-top:5px}.asc-react tr.selected{background:#fff7e8}.asc-react-chip{background:#f5e8d0;color:#751f2b;border-radius:30px;padding:6px 10px;font-size:12px;font-weight:800}.asc-react-empty{padding:30px;text-align:center}.asc-react-detail{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;background:#fff;border:1px solid #e3d6c8;border-radius:16px;padding:25px;margin-top:18px}.asc-react-detail h2{color:#751f2b}.asc-react-description{white-space:pre-wrap;overflow-wrap:anywhere}.asc-react-history{padding:8px 14px;margin:12px 0;border-left:4px solid #d5ab4e;background:#faf5eb}.asc-react-history p{white-space:pre-wrap}.asc-react-detail form,.asc-react-detail label{display:grid;gap:9px}.asc-react-detail form{align-content:start}.asc-react-detail textarea{resize:vertical}.asc-react-detail form button{background:#751f2b;border:0;padding:14px;color:white;font-weight:800;border-radius:10px;cursor:pointer}.asc-react-checkbox{display:flex!important;align-items:center;flex-direction:row}.asc-react-error{color:#982a2a}.asc-react-success{color:#216044}@media(max-width:850px){.asc-react-detail{grid-template-columns:1fr}.asc-react{padding:20px 12px}}
+
+
+
+
+
+
+/* ==========================================
+   ADMIN SUPPORT - GOLD & IVORY THEME
+   Complaints and Enquiries
+========================================== */
+
+.ra-admin-content .asc-react {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #fbf8f3;
+  color: #30251f;
+}
+
+/* PAGE HEADING */
+.ra-admin-content .asc-react-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-bottom: 32px;
+}
+
+.ra-admin-content .asc-react-eyebrow {
+  color: #b48a45;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.ra-admin-content .asc-react-heading h1 {
+  margin: 10px 0;
+  color: #a77b38;
+  font-size: clamp(30px, 3vw, 42px);
+  font-weight: 750;
+  letter-spacing: -.8px;
+}
+
+.ra-admin-content .asc-react-heading p {
+  color: #777078;
+  font-size: 15px;
+}
+
+/* NAVIGATION TABS */
+.ra-admin-content .asc-react-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ra-admin-content .asc-react-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 16px;
+  border: 1px solid #e4d2b5;
+  border-radius: 10px;
+  background: #fff;
+  color: #8b672f;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.ra-admin-content .asc-react-links a:hover {
+  background: #f7efdf;
+  border-color: #bd9148;
+}
+
+.ra-admin-content .asc-react-links a.active {
+  background: linear-gradient(110deg, #bd9148, #e5c477);
+  border-color: #bd9148;
+  color: #302217;
+}
+
+.ra-admin-content .asc-react-links a b {
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* SEARCH AND FILTER TOOLBAR */
+.ra-admin-content .asc-react-toolbar {
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 190px auto auto;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.ra-admin-content .asc-react-toolbar input,
+.ra-admin-content .asc-react-toolbar select {
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: 0 14px;
+  border: 1px solid #e3d5c2;
+  border-radius: 10px;
+  background: #fff;
+  color: #30251f;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.ra-admin-content .asc-react-toolbar input:focus,
+.ra-admin-content .asc-react-toolbar select:focus {
+  border-color: #bd9148;
+  box-shadow: 0 0 0 3px #bd91481c;
+}
+
+.ra-admin-content .asc-react-toolbar input::placeholder {
+  color: #91868a;
+}
+
+.ra-admin-content .asc-react-toolbar button {
+  height: 48px;
+  padding: 0 22px;
+  border: 1px solid #bd9148;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #bd9148, #e5c477);
+  color: #302217;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.ra-admin-content .asc-react-toolbar button:hover {
+  background: #a77b38;
+  color: #fff;
+}
+
+.ra-admin-content .asc-react-toolbar > span {
+  color: #777078;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* TABLE PANEL */
+.ra-admin-content .asc-react-panel {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #eadfce;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(64, 43, 22, .04);
+}
+
+.ra-admin-content .asc-react-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ra-admin-content .asc-react-table-scroll table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ra-admin-content .asc-react-table-scroll thead {
+  background: #f6eddd;
+}
+
+.ra-admin-content .asc-react-table-scroll th {
+  padding: 17px 19px;
+  background: #f6eddd;
+  color: #8b672f;
+  border-bottom: 1px solid #eadbc3;
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.ra-admin-content .asc-react-table-scroll td {
+  padding: 17px 19px;
+  color: #493d40;
+  border-bottom: 1px solid #f0ebe4;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.ra-admin-content .asc-react-table-scroll tbody tr {
+  background: #fff;
+  transition: background .2s ease;
+}
+
+.ra-admin-content .asc-react-table-scroll tbody tr:hover {
+  background: #fdf9f1;
+}
+
+.ra-admin-content .asc-react-table-scroll tbody tr.selected {
+  background: #fbf2df;
+}
+
+.ra-admin-content .asc-react-table-scroll tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ra-admin-content .asc-react-table-scroll td strong {
+  color: #49302c;
+  font-weight: 750;
+}
+
+.ra-admin-content .asc-react-table-scroll td small {
+  display: block;
+  margin-top: 5px;
+  color: #91868a;
+  font-size: 11px;
+}
+
+/* STATUS CHIPS */
+.ra-admin-content .asc-react-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #f7efdf;
+  color: #8b672f;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+/* REVIEW / ACT BUTTON */
+.ra-admin-content .asc-react-table-scroll td button {
+  padding: 9px 14px;
+  border: 1px solid #bd9148;
+  border-radius: 8px;
+  background: #f7efdf;
+  color: #805c27;
+  font-size: 11px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.ra-admin-content .asc-react-table-scroll td button:hover {
+  background: #bd9148;
+  color: #fff;
+}
+
+/* EMPTY STATE */
+.ra-admin-content .asc-react-empty {
+  padding: 55px 20px;
+  margin: 0;
+  color: #82777b;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* DETAILS PANEL */
+.ra-admin-content .asc-react-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, .8fr);
+  gap: 25px;
+  margin-top: 22px;
+  padding: 25px;
+  background: #fff;
+  border: 1px solid #eadfce;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(64, 43, 22, .04);
+}
+
+.ra-admin-content .asc-react-detail h2,
+.ra-admin-content .asc-react-detail h3 {
+  color: #a77b38;
+}
+
+.ra-admin-content .asc-react-detail p {
+  color: #71676b;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ra-admin-content .asc-react-description {
+  padding: 15px;
+  background: #fbf8f3;
+  border-radius: 10px;
+}
+
+.ra-admin-content .asc-react-history {
+  padding: 13px;
+  margin: 10px 0;
+  background: #fbf8f3;
+  border-left: 3px solid #bd9148;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* ADMIN ACTION FORM */
+.ra-admin-content .asc-react-detail form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+  background: #fbf8f3;
+  border: 1px solid #eee3d3;
+  border-radius: 12px;
+}
+
+.ra-admin-content .asc-react-detail form label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #49302c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ra-admin-content .asc-react-detail form input:not([type="checkbox"]),
+.ra-admin-content .asc-react-detail form select,
+.ra-admin-content .asc-react-detail form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #e3d5c2;
+  border-radius: 8px;
+  background: #fff;
+  color: #30251f;
+  font: inherit;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.ra-admin-content .asc-react-detail form input:focus,
+.ra-admin-content .asc-react-detail form select:focus,
+.ra-admin-content .asc-react-detail form textarea:focus {
+  outline: none;
+  border-color: #bd9148;
+  box-shadow: 0 0 0 3px #bd91481c;
+}
+
+.ra-admin-content .asc-react-detail form .asc-react-checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+
+.ra-admin-content .asc-react-detail form button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #bd9148;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #bd9148, #e5c477);
+  color: #302217;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.ra-admin-content .asc-react-detail form button:hover {
+  background: #a77b38;
+  color: #fff;
+}
+
+.ra-admin-content .asc-react-detail form button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+/* FEEDBACK MESSAGES */
+.ra-admin-content .asc-react-error,
+.ra-admin-content .asc-react-success {
+  padding: 13px 16px;
+  margin: 0 0 16px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.ra-admin-content .asc-react-error {
+  background: #fff0ed;
+  border: 1px solid #edc8c1;
+  color: #a33e36;
+}
+
+.ra-admin-content .asc-react-success {
+  background: #eaf7ee;
+  border: 1px solid #c9e8d2;
+  color: #287548;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .ra-admin-content .asc-react-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .ra-admin-content .asc-react-toolbar {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ra-admin-content .asc-react-toolbar input {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 600px) {
+  .ra-admin-content .asc-react {
+    padding: 20px 13px;
+  }
+
+  .ra-admin-content .asc-react-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .ra-admin-content .asc-react-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .ra-admin-content .asc-react-toolbar input {
+    grid-column: auto;
+  }
+
+  .ra-admin-content .asc-react-links {
+    width: 100%;
+  }
+
+  .ra-admin-content .asc-react-links a {
+    flex: 1;
+    justify-content: center;
+  }
+}

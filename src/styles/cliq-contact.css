@@ -1,0 +1,184 @@
+
+/* =========================================
+   CONTACT PAGE MAIN BACKGROUND
+========================================= */
+
+.cliq-contact-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 70px 0 65px;
+  background: #ededed;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   CONTACT INFORMATION WHITE PANEL
+========================================= */
+
+.cliq-contact-container {
+  width: 82%;
+  max-width: 1500px;
+  min-height: 585px;
+  margin: 0 auto;
+  padding: 42px 20px 55px;
+  background: #fff;
+  box-sizing: border-box;
+  color: #222;
+}
+
+.cliq-contact-container h1 {
+  margin: 0 0 18px;
+  font-size: 23px;
+  font-weight: 400;
+  color: #222;
+}
+
+.cliq-contact-container p {
+  margin: 0;
+  padding-left: 11px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: #222;
+}
+
+.cliq-contact-intro {
+  margin-bottom: 48px !important;
+}
+
+.cliq-contact-section h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+}
+
+.cliq-contact-section a {
+  color: #172cbd;
+  text-decoration: underline;
+}
+
+.cliq-guidance {
+  margin-bottom: 49px;
+}
+
+.cliq-immediate {
+  margin-bottom: 48px;
+}
+
+.cliq-post-heading {
+  margin-top: 8px !important;
+}
+
+.cliq-team {
+  margin-top: 0;
+}
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.cliq-contact-divider {
+  width: 82%;
+  max-width: 1500px;
+  height: 1px;
+  margin: 48px auto 99px;
+  background: #aaa;
+}
+
+/* =========================================
+   BOTTOM THREE CARDS
+========================================= */
+
+.cliq-contact-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 82%;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.cliq-contact-footer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 210px;
+  gap: 18px;
+  background: #fff;
+  border-radius: 5px;
+  color: #222;
+  text-decoration: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.cliq-contact-footer-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cliq-contact-footer-card svg {
+  width: 36px;
+  height: 36px;
+  color: #ed174c;
+  stroke-width: 1.7;
+}
+
+.cliq-contact-footer-card span {
+  font-size: 21px;
+  font-weight: 400;
+  color: #222;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .cliq-contact-page {
+    padding: 25px 0 40px;
+  }
+
+  .cliq-contact-container {
+    width: 94%;
+    min-height: 0;
+    padding: 28px 16px 40px;
+  }
+
+  .cliq-contact-container h1 {
+    font-size: 21px;
+  }
+
+  .cliq-contact-container p {
+    font-size: 14px;
+    padding-left: 8px;
+  }
+
+  .cliq-contact-section h2 {
+    font-size: 16px;
+  }
+
+  .cliq-contact-intro {
+    margin-bottom: 35px !important;
+  }
+
+  .cliq-guidance,
+  .cliq-immediate {
+    margin-bottom: 35px;
+  }
+
+  .cliq-contact-divider {
+    width: 94%;
+    margin: 40px auto 45px;
+  }
+
+  .cliq-contact-footer {
+    width: 94%;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .cliq-contact-footer-card {
+    min-height: 140px;
+  }
+}

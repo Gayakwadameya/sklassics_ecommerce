@@ -1,0 +1,661 @@
+
+/* =========================================
+   CLIQ CARE PAGE
+========================================= */
+
+.cliq-care-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 66px 24px 70px;
+  background: #eeeeee;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+.cliq-care-layout {
+  width: 100%;
+  max-width: 1356px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 330px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* =========================================
+   LEFT SIDEBAR
+========================================= */
+
+.cliq-care-sidebar {
+  background: #fff;
+  border-radius: 8px;
+  padding: 27px 27px 25px;
+  box-sizing: border-box;
+}
+
+.cliq-care-sidebar h2 {
+  margin: 0;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ededed;
+  color: #222;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.cliq-care-topic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-top: 16px;
+}
+
+.cliq-care-topic {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 17px;
+  align-items: center;
+  color: #222;
+  text-decoration: none;
+}
+
+.cliq-care-topic-icon {
+  width: 36px;
+  height: 36px;
+  color: #666;
+  stroke-width: 1.2;
+}
+
+.cliq-care-topic strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.cliq-care-topic small {
+  display: block;
+  max-width: 190px;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.cliq-care-topic:hover strong {
+  color: #c91f60;
+}
+
+/* =========================================
+   RIGHT CONTENT
+========================================= */
+
+.cliq-care-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* =========================================
+   TOP INTRODUCTION CARD
+========================================= */
+
+.cliq-care-hero {
+  min-height: 239px;
+  padding: 30px 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.cliq-care-hero-text h1 {
+  margin: 0 0 14px;
+  color: #222;
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.cliq-care-hero-text p {
+  margin: 0;
+  color: #777;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.cliq-care-agent-art {
+  width: 270px;
+  height: 175px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cliq-care-agent-circle {
+  position: relative;
+  width: 190px;
+  height: 155px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2879c8;
+  background: #eaf3ff;
+  border-radius: 50%;
+}
+
+.cliq-care-agent-circle svg {
+  width: 100px;
+  height: 100px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.cliq-care-agent-heart {
+  position: absolute;
+  top: 36px;
+  left: 35px;
+  color: #ed7b91;
+  font-size: 25px;
+}
+
+/* =========================================
+   RECENT ORDERS CARD
+========================================= */
+
+.cliq-care-orders {
+  min-height: 340px;
+  padding: 25px 20px 27px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 8px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.cliq-care-orders-art {
+  position: relative;
+  width: 220px;
+  height: 145px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f8ff;
+  border-radius: 48% 52% 45% 55%;
+}
+
+.cliq-care-phone {
+  position: relative;
+  width: 65px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d7195b;
+  background: #fff;
+  border: 3px solid #d7195b;
+  border-radius: 12px;
+}
+
+.cliq-care-phone-search {
+  position: absolute;
+  color: #d7195b;
+}
+
+.cliq-care-art-dot {
+  position: absolute;
+  width: 17px;
+  height: 17px;
+  background: #73a8ee;
+  border-radius: 50%;
+}
+
+.dot-one {
+  left: 35px;
+  bottom: 30px;
+}
+
+.dot-two {
+  right: 35px;
+  bottom: 42px;
+  width: 12px;
+  height: 12px;
+}
+
+.dot-three {
+  right: 52px;
+  top: 22px;
+  width: 10px;
+  height: 10px;
+  background: #e88ba9;
+}
+
+.cliq-care-orders h2 {
+  margin: 8px 0 5px;
+  color: #222;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.cliq-care-orders p {
+  margin: 0;
+  color: #999;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.cliq-care-login {
+  margin-top: 22px;
+  color: #cf1d60;
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cliq-care-login:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   OTHER ISSUES
+========================================= */
+
+.cliq-care-other-issues {
+  padding: 25px 35px 35px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.cliq-care-other-issues h2 {
+  margin: 0 0 18px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #ededed;
+  color: #222;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.cliq-care-issue-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 26px 27px;
+}
+
+.cliq-care-issue-card {
+  min-height: 110px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #fce9f0;
+  border-radius: 7px;
+  color: #cc2863;
+  text-decoration: none;
+  font-size: 15px;
+  transition: background 0.2s ease, transform 0.2s ease;
+  box-sizing: border-box;
+}
+
+.cliq-care-issue-card:hover {
+  background: #f9dce7;
+  transform: translateY(-2px);
+}
+
+.cliq-care-issue-icon {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e88bad;
+  background: #fff1f5;
+  border-radius: 50%;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1050px) {
+  .cliq-care-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+
+  .cliq-care-issue-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .cliq-care-hero {
+    padding: 25px;
+  }
+
+  .cliq-care-agent-art {
+    width: 190px;
+  }
+}
+
+@media (max-width: 700px) {
+  .cliq-care-page {
+    padding: 25px 14px 40px;
+  }
+
+  .cliq-care-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cliq-care-sidebar {
+    padding: 20px;
+  }
+
+  .cliq-care-topic-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+
+  .cliq-care-topic {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .cliq-care-topic-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .cliq-care-topic strong {
+    font-size: 13px;
+  }
+
+  .cliq-care-topic small {
+    font-size: 11px;
+  }
+
+  .cliq-care-hero {
+    min-height: 190px;
+    padding: 24px;
+  }
+
+  .cliq-care-hero-text h1 {
+    font-size: 23px;
+  }
+
+  .cliq-care-hero-text p {
+    font-size: 14px;
+  }
+
+  .cliq-care-agent-art {
+    width: 110px;
+    height: 120px;
+  }
+
+  .cliq-care-agent-circle {
+    width: 105px;
+    height: 105px;
+  }
+
+  .cliq-care-agent-circle svg {
+    width: 65px;
+    height: 65px;
+    padding: 10px;
+  }
+
+  .cliq-care-agent-heart {
+    top: 22px;
+    left: 15px;
+    font-size: 17px;
+  }
+
+  .cliq-care-orders {
+    min-height: 310px;
+  }
+
+  .cliq-care-other-issues {
+    padding: 20px;
+  }
+
+  .cliq-care-issue-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .cliq-care-issue-card {
+    min-height: 85px;
+  }
+}
+
+@media (max-width: 380px) {
+  .cliq-care-topic-list {
+    grid-template-columns: 1fr;
+  }
+
+  .cliq-care-hero {
+    align-items: flex-start;
+  }
+
+  .cliq-care-agent-art {
+    width: 85px;
+  }
+}
+
+/* =========================================
+   SIDEBAR TOPIC BUTTONS
+========================================= */
+
+.cliq-care-topic {
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cliq-care-topic.active .cliq-care-topic-icon,
+.cliq-care-topic.active strong {
+  color: #cf1d60;
+}
+
+.cliq-care-topic:hover strong {
+  color: #cf1d60;
+}
+
+/* =========================================
+   FAQ CONTENT PANEL
+========================================= */
+
+.cliq-care-faq-panel {
+  min-height: 440px;
+  padding: 25px 30px 35px;
+  background: #fff;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.cliq-care-faq-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 19px;
+  border-bottom: 1px solid #ededed;
+}
+
+.cliq-care-faq-header h2 {
+  margin: 0;
+  color: #222;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.cliq-care-faq-header button {
+  padding: 5px 0;
+  border: none;
+  background: transparent;
+  color: #cf1d60;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.cliq-care-faq-header button:hover {
+  text-decoration: underline;
+}
+
+.cliq-care-faq-body {
+  padding-top: 26px;
+}
+
+.cliq-care-faq-body h3 {
+  margin: 0 0 18px;
+  color: #222;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.cliq-care-faq-body h3 span {
+  font-size: 15px;
+  font-weight: 400;
+  color: #666;
+}
+
+.cliq-care-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.cliq-care-faq-question {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.cliq-care-faq-question:hover {
+  color: #cf1d60;
+}
+
+/* Other issue cards are buttons now */
+.cliq-care-issue-card {
+  width: 100%;
+  border: none;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Responsive FAQ */
+@media (max-width: 700px) {
+  .cliq-care-faq-panel {
+    padding: 20px;
+  }
+
+  .cliq-care-faq-header {
+    align-items: flex-start;
+  }
+
+  .cliq-care-faq-header h2 {
+    font-size: 16px;
+  }
+
+  .cliq-care-faq-header button {
+    font-size: 12px;
+  }
+
+  .cliq-care-faq-body h3 {
+    font-size: 15px;
+  }
+
+  .cliq-care-faq-body h3 span {
+    font-size: 13px;
+  }
+
+  .cliq-care-faq-question {
+    font-size: 14px;
+  }
+}
+
+/* Sticky All Help Topics Sidebar */
+.cliq-care-sidebar {
+  position: sticky;
+  top: 185px; /* Keeps space for the fixed header */
+  align-self: start;
+  height: fit-content;
+  z-index: 10;
+}
+
+/* Keep the sidebar and FAQ content aligned */
+.cliq-care-layout {
+  align-items: start;
+}
+
+/* Mobile: disable sticky positioning */
+@media (max-width: 768px) {
+  .cliq-care-sidebar {
+    position: static;
+    top: auto;
+  }
+}
+.cliq-care-faq-answer {
+  margin: 12px 0 20px;
+  padding: 25px;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.cliq-care-faq-answer > p {
+  margin: 0 0 30px;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.cliq-care-helpful {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 25px;
+  border-radius: 8px;
+  background: #f5cbdc;
+}
+
+.cliq-care-helpful-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.cliq-care-helpful-actions button {
+  min-width: 100px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #c51d59;
+  cursor: pointer;
+}
+
+.cliq-care-faq-question {
+  display: block;
+  width: 100%;
+  padding: 12px 0;
+  border: none;
+  background: transparent;
+  text-align: left;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+}

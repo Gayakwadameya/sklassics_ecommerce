@@ -1,0 +1,188 @@
+
+/* =========================================
+   TATA CLIQ CASH TERMS PAGE
+========================================= */
+
+.cliq-gift-terms-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 0 0 65px;
+  background-color: #ededed;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   WHITE TERMS AND CONDITIONS CONTAINER
+========================================= */
+
+.cliq-gift-terms-content {
+  width: 78.5%;
+  max-width: 1355px;
+  min-height: 300px;
+  margin: 0 auto;
+  padding: 38px 18px 55px;
+  background-color: #fff;
+  color: #111;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+/* Main heading */
+
+.cliq-gift-terms-content h1 {
+  margin: 0 0 18px;
+  padding: 0;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Section headings */
+
+.cliq-gift-terms-content h3 {
+  margin: 27px 0 2px;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Paragraphs */
+
+.cliq-gift-terms-content p {
+  margin: 0 0 15px;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1.72;
+  font-weight: 400;
+  color: #111;
+  text-align: left;
+}
+
+/* =========================================
+   HORIZONTAL DIVIDER
+========================================= */
+
+.cliq-gift-terms-divider {
+  width: 78.5%;
+  max-width: 1355px;
+  height: 1px;
+  margin: 48px auto 0;
+  background-color: #aaa;
+}
+
+/* =========================================
+   BOTTOM SUPPORT CARDS
+========================================= */
+
+.cliq-gift-terms-support {
+  width: 78.5%;
+  max-width: 1355px;
+  margin: 100px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Individual cards */
+
+.cliq-gift-terms-card {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  background-color: #fff;
+  border-radius: 4px;
+  color: #222;
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 23px;
+  font-weight: 400;
+  transition: background-color 0.2s ease;
+}
+
+/* Card hover */
+
+.cliq-gift-terms-card:hover {
+  background-color: #fafafa;
+}
+
+/* Pink outline icons */
+
+.cliq-gift-terms-card svg {
+  width: 36px;
+  height: 36px;
+  color: #ed174c;
+  stroke: #ed174c;
+  stroke-width: 1.7;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1024px) {
+  .cliq-gift-terms-content,
+  .cliq-gift-terms-divider,
+  .cliq-gift-terms-support {
+    width: 90%;
+  }
+
+  .cliq-gift-terms-support {
+    gap: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 650px) {
+  .cliq-gift-terms-page {
+    padding-bottom: 35px;
+  }
+
+  .cliq-gift-terms-content {
+    width: 100%;
+    padding: 25px 16px 35px;
+  }
+
+  .cliq-gift-terms-content h1 {
+    font-size: 15px;
+  }
+
+  .cliq-gift-terms-content h3 {
+    font-size: 15px;
+  }
+
+  .cliq-gift-terms-content p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .cliq-gift-terms-divider {
+    width: 90%;
+    margin-top: 30px;
+  }
+
+  .cliq-gift-terms-support {
+    width: 90%;
+    margin-top: 40px;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .cliq-gift-terms-card {
+    min-height: 135px;
+    font-size: 20px;
+  }
+}
