@@ -420,7 +420,7 @@
     border: 2px solid #d7b460;
     border-radius: 50%;
     background: #fff2f1;
-    overflow: hidden
+    overflow: hidden;
 }
 
 .royal-collection-visual img {
@@ -429,7 +429,9 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    z-index: 1
+    z-index: 1;
+    overflow: hidden;
+
 }
 
 .royal-collection-visual span {
@@ -485,7 +487,7 @@
 
 .royal-featured-photo img {
     width: 100%;
-    height: 100%;
+    height: 98%;
     object-fit: contain;
     background: #fff
 }
@@ -739,15 +741,15 @@
     }
 
     .royal-featured-photo {
-        height: 150px
+        height: 222px;
     }
 
     .royal-featured-info {
-        padding: 10px
+        padding: 10px;
     }
 
     .royal-featured-info h3 {
-        font-size: 13px
+        font-size: 13px;
     }
 
     .royal-featured-info strong {
@@ -2605,6 +2607,7 @@
   align-self: center;
 }
 
+}
 /* Mobile adjustments */
 @media (max-width: 768px) {
   .ra-header .ra-utility-bar {
@@ -2868,5 +2871,83 @@ header.ra-header .ra-utility-links {
   .ra-header .ra-search {
     height: 42px !important;
     min-height: 42px !important;
+  }
+}
+
+
+/* HOME: FEATURED PRODUCT CARDS — SAME IMAGE SIZE, NOTHING COVERS THE TEXT */
+
+/* Card is a column: photo on top, text below, buttons line up at the bottom */
+html body .royal-home .royal-featured-card {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+}
+
+/* Photo box: fixed size, clips anything that is too big */
+html body .royal-home .royal-featured-photo {
+  position: relative !important;
+  display: block !important;
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  height: 222px !important;
+  overflow: hidden !important;
+}
+
+/* The image fills the box exactly and cannot grow out of it */
+html body .royal-home .royal-featured-photo img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: contain !important;
+}
+
+/* Emoji fallback (when a product has no image) stays centred */
+html body .royal-home .royal-featured-photo > span {
+  position: absolute !important;
+  inset: 0 !important;
+  display: grid !important;
+  place-items: center !important;
+}
+
+/* Discount badge stays on top of the photo */
+html body .royal-home .royal-featured-photo > b {
+  z-index: 2 !important;
+}
+
+/* Text area grows, "View Details" sits at the bottom of every card */
+html body .royal-home .royal-featured-info {
+  flex: 1 1 auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+html body .royal-home .royal-featured-info > span {
+  margin-top: auto !important;
+}
+
+/* PHONES + SMALL TABLETS: every image the same size, cropped to fill */
+@media (max-width: 800px) {
+  html body .royal-home .royal-featured-photo {
+    height: auto !important;
+    aspect-ratio: 4 / 5 !important;
+  }
+
+  html body .royal-home .royal-featured-photo img {
+    object-fit: cover !important;
+    object-position: center top !important;
+  }
+
+  /* Two-line room for the category name and the title, so rows line up */
+  html body .royal-home .royal-featured-info > small {
+    display: block !important;
+    min-height: 2.7em !important;
+    line-height: 1.35 !important;
+  }
+
+  html body .royal-home .royal-featured-info h3 {
+    min-height: 2.7em !important;
   }
 }

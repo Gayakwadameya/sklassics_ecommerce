@@ -1,0 +1,917 @@
+* {
+  box-sizing: border-box;
+}
+
+.perks-page {
+  width: 100%;
+  background: #ededed;
+  min-height: 100vh;
+  padding: 40px 20px 65px;
+  color: #292929;
+  overflow: visible;
+}
+
+.perks-layout {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr) 255px;
+  gap: 22px;
+  align-items: start;
+}
+
+/* SIDEBAR */
+
+.perks-sidebar,
+.perks-profile-card,
+.perks-status-card,
+.perks-benefits {
+  background: #fff;
+  border-radius: 8px;
+}
+
+.perks-sidebar {
+  position: sticky;
+  top: 125px;
+  align-self: start;
+  height: fit-content;
+  max-height: none;
+  overflow: visible;
+}
+
+.perks-menu-heading {
+  background: #fafafa;
+  padding: 27px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.perks-menu {
+  padding: 10px 12px 18px;
+}
+
+.perks-menu a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 67px;
+  padding: 12px 18px;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+}
+
+.perks-menu a svg {
+  color: #777;
+  flex-shrink: 0;
+}
+
+.perks-menu a:hover,
+.perks-menu a.active,
+.perks-menu a.active svg {
+  color: #ed145b;
+}
+
+.perks-menu a.active {
+  font-weight: 600;
+}
+
+/* MAIN - INDEPENDENT SCROLLING */
+
+.perks-main {
+  min-width: 0;
+  min-height: 0;
+  height: auto;
+  overflow: visible;
+}
+
+/* BRONZE HERO */
+
+.perks-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 75% 20%, rgba(255, 220, 198, 0.35), transparent 35%),
+    radial-gradient(ellipse at 20% 80%, rgba(75, 35, 28, 0.35), transparent 45%),
+    linear-gradient(120deg, #75483e 0%, #a87565 48%, #704238 100%);
+  border-radius: 13px;
+  padding: 28px 32px;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(75, 40, 30, 0.18);
+}
+
+.perks-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .13;
+  background-image: radial-gradient(#fff 0.7px, transparent .7px);
+  background-size: 5px 5px;
+}
+
+.perks-hero-top,
+.perks-hero-content,
+.perks-tier-progress {
+  position: relative;
+  z-index: 1;
+}
+
+.perks-hero-top {
+  min-height: 75px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.perks-brand {
+  font-size: 25px;
+  font-weight: 300;
+  letter-spacing: -1px;
+}
+
+.perks-brand span {
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.perks-hero-top > span {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.perks-hero-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  padding-top: 29px;
+}
+
+.perks-hero-copy > p {
+  font-size: 15px;
+  margin: 0 0 7px;
+}
+
+.perks-hero-copy h1 {
+  font-size: 20px;
+  margin: 0 0 28px;
+  font-weight: 700;
+}
+
+.perks-neucoins-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 202px;
+  min-height: 68px;
+  color: white;
+  border: 1px solid rgba(255,255,255,.5);
+  background: rgba(255,255,255,.18);
+  border-radius: 15px;
+  text-decoration: none;
+}
+
+.perks-neucoins-box span {
+  font-size: 12px;
+}
+
+.perks-neucoins-box strong {
+  font-size: 21px;
+  margin-top: 4px;
+}
+
+.perks-neucoins-box svg {
+  position: absolute;
+  right: 12px;
+  top: 23px;
+}
+
+.perks-shop-button {
+  display: inline-block;
+  margin-top: 27px;
+  padding: 9px 24px;
+  background: #56342d;
+  color: #fff;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 7px;
+}
+
+.perks-card-art {
+  min-height: 150px;
+  max-width: 240px;
+  width: 100%;
+  justify-self: center;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 15px;
+  background:
+    radial-gradient(circle at 75% 25%, rgba(255,255,255,.3), transparent 35%),
+    linear-gradient(135deg, #5e3831, #bd8876 60%, #59352e);
+  box-shadow: 0 12px 25px rgba(43, 20, 15, .3);
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+.perks-card-logo {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+}
+
+.perks-card-logo span {
+  font-size: 15px;
+}
+
+.perks-card-stars {
+  text-align: center;
+  font-size: 20px;
+  opacity: .7;
+}
+
+.perks-card-art > strong {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.perks-tier-progress {
+  margin: 28px 5px 0;
+}
+
+.perks-tier-line {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  position: relative;
+}
+
+.perks-tier-line::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-top: 1px dashed rgba(255,255,255,.75);
+}
+
+.perks-tier-line span {
+  width: 10px;
+  height: 10px;
+  background: #35231f;
+  border-radius: 50%;
+  justify-self: center;
+  z-index: 1;
+}
+
+.perks-tier-line span.selected {
+  width: 15px;
+  height: 15px;
+  background: white;
+}
+
+.perks-tier-labels {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 13px;
+  text-align: center;
+  font-size: 11px;
+}
+
+.perks-tier-labels .selected {
+  font-weight: 700;
+}
+
+/* BENEFITS */
+
+.perks-benefits {
+  margin-top: 18px;
+  padding: 0 27px 30px;
+}
+
+.perks-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid #e4e4e4;
+}
+
+.perks-tabs button {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  padding: 25px 8px 18px;
+  color: #999;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.perks-tabs button.active {
+  color: #222;
+  border-bottom-color: #222;
+  font-weight: 600;
+}
+
+.perks-benefit-list {
+  padding: 15px 0 5px;
+}
+
+.perks-benefit-row {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 20px;
+  gap: 10px;
+  align-items: center;
+  padding: 13px 8px;
+}
+
+.perks-benefit-row > svg:first-child {
+  color: #a8755f;
+}
+
+.perks-benefit-row > svg:last-child {
+  color: #aaa;
+}
+
+.perks-benefit-row h3 {
+  font-size: 15px;
+  margin: 0 0 5px;
+}
+
+.perks-benefit-row p {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* PROMOTIONAL BANNERS */
+
+.perks-discover-banner {
+  min-height: 124px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 25px;
+  border-radius: 13px;
+  background: linear-gradient(110deg, #080808, #262626);
+  color: white;
+  text-decoration: none;
+  overflow: hidden;
+}
+
+.perks-discover-banner > div:first-child > span {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.perks-discover-banner p {
+  font-size: 10px;
+  color: #d2c4bb;
+  margin: 12px 0 0;
+}
+
+.perks-tier-cards {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.perks-tier-cards span {
+  display: grid;
+  place-items: center;
+  width: 49px;
+  height: 68px;
+  border-radius: 5px;
+  background: linear-gradient(145deg, #d0a18b, #55362e);
+  box-shadow: 0 5px 12px #000;
+  font-size: 7px;
+  font-weight: 700;
+  transform: perspective(150px) rotateY(-8deg);
+}
+
+.perks-tier-cards span:nth-child(2) {
+  background: linear-gradient(145deg, #ddd, #555);
+}
+
+.perks-tier-cards span:nth-child(3) {
+  background: linear-gradient(145deg, #d4a54b, #61441d);
+}
+
+.perks-tier-cards span:nth-child(4) {
+  background: linear-gradient(145deg, #aaa, #333);
+}
+
+.perks-section-heading {
+  text-align: center;
+  font-size: 17px;
+  margin: 30px 0 18px;
+}
+
+.perks-promo-banner {
+  min-height: 100px;
+  border-radius: 12px;
+  padding: 22px;
+  color: white;
+  background: linear-gradient(110deg, #986356, #d6a394);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 7px;
+}
+
+.perks-promo-banner strong {
+  font-size: 15px;
+}
+
+.perks-promo-banner span {
+  font-size: 11px;
+}
+
+.perks-beauty-banner {
+  margin-top: 17px;
+  padding: 22px;
+  min-height: 112px;
+  display: grid;
+  grid-template-columns: 105px 1fr;
+  gap: 15px;
+  align-items: center;
+  border-radius: 12px;
+  background: linear-gradient(110deg, #fbe7fa, #f4f2fb);
+}
+
+.perks-beauty-title {
+  display: flex;
+  flex-direction: column;
+  color: #e52e85;
+  line-height: .95;
+}
+
+.perks-beauty-title strong {
+  font-size: 21px;
+}
+
+.perks-beauty-title span {
+  font-size: 19px;
+}
+
+.perks-beauty-banner h3 {
+  margin: 0 0 6px;
+  font-size: 13px;
+}
+
+.perks-beauty-banner p {
+  margin: 0;
+  font-size: 11px;
+}
+
+.perks-beauty-steps {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  text-align: center;
+}
+
+.perks-beauty-steps span {
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.perks-birthday-banner {
+  margin-top: 17px;
+  min-height: 110px;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: linear-gradient(110deg, #f9e8ef, #fbe9d9);
+}
+
+.perks-birthday-art {
+  font-size: 43px;
+}
+
+.perks-birthday-banner h3 {
+  margin: 0 0 7px;
+  font-family: Georgia, serif;
+  font-size: 17px;
+}
+
+.perks-birthday-banner p {
+  margin: 0 0 8px;
+  font-size: 11px;
+}
+
+.perks-birthday-banner a {
+  color: #333;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+/* FAQ */
+
+.perks-faq-heading {
+  margin-top: 35px;
+}
+
+.perks-faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.perks-faq-list a {
+  min-height: 62px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 20px;
+  border: 1px solid #e6e6e6;
+  border-radius: 9px;
+  color: #555;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.perks-faq-list a svg:first-child {
+  color: #777;
+}
+
+.perks-faq-list a svg:last-child {
+  margin-left: auto;
+  color: #aaa;
+}
+
+/* RIGHT SIDE */
+
+.perks-right {
+  position: sticky;
+  top: 125px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  height: fit-content;
+  max-height: none;
+  overflow: visible;
+}
+
+.perks-profile-card {
+  text-align: center;
+  padding: 30px 18px 25px;
+}
+
+.perks-avatar {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 15px;
+  background: #b34cc0;
+  color: white;
+  font-size: 23px;
+}
+
+.perks-profile-card h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.perks-profile-card p {
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+
+.perks-profile-card p span {
+  font-size: 10px;
+}
+
+.perks-profile-card small {
+  color: #777;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.perks-status-card {
+  padding: 18px 20px;
+}
+
+.perks-status-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #eee;
+}
+
+.perks-bronze-symbol {
+  width: 39px;
+  height: 39px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: linear-gradient(135deg, #704238, #c69a85);
+}
+
+.perks-status-heading strong {
+  flex: 1;
+  font-size: 13px;
+}
+
+.perks-status-coins {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 17px;
+}
+
+.perks-neucoin-symbol {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  color: #ed145b;
+  font-weight: 700;
+}
+
+.perks-status-coins div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.perks-status-coins span {
+  font-size: 12px;
+  color: #555;
+}
+
+.perks-status-coins strong {
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .perks-page {
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  .perks-layout {
+    height: auto;
+    grid-template-columns: 225px minmax(0, 1fr);
+  }
+
+  .perks-main {
+    height: auto;
+    overflow: visible;
+  }
+
+  .perks-right {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 700px) {
+  .perks-page {
+    padding: 22px 12px 45px;
+  }
+
+  .perks-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .perks-right {
+    grid-column: auto;
+    display: flex;
+  }
+
+  .perks-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .perks-menu a {
+    min-height: 54px;
+    padding: 9px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .perks-hero {
+    padding: 0 17px 20px;
+  }
+
+  .perks-hero-top > span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .perks-hero-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .perks-hero-copy h1 {
+    font-size: 15px;
+  }
+
+  .perks-card-art {
+    min-height: 115px;
+    padding: 12px;
+  }
+
+  .perks-card-logo {
+    font-size: 15px;
+  }
+
+  .perks-neucoins-box {
+    width: 100%;
+  }
+
+  .perks-benefits {
+    padding: 0 15px 22px;
+  }
+
+  .perks-tabs button {
+    font-size: 11px;
+  }
+
+  .perks-discover-banner {
+    padding: 15px;
+  }
+
+  .perks-tier-cards span {
+    width: 35px;
+    height: 55px;
+    font-size: 6px;
+  }
+
+  .perks-beauty-banner {
+    grid-template-columns: 80px 1fr;
+    padding: 15px;
+  }
+
+  .perks-beauty-title strong {
+    font-size: 17px;
+  }
+
+  .perks-beauty-title span {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 420px) {
+  .perks-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .perks-hero-content {
+    grid-template-columns: 1fr;
+  }
+
+  .perks-card-art {
+    width: 75%;
+    justify-self: start;
+  }
+
+  .perks-tier-labels {
+    font-size: 9px;
+  }
+
+  .perks-discover-banner p {
+    display: none;
+  }
+
+  .perks-tier-cards span {
+    width: 29px;
+    height: 45px;
+    font-size: 5px;
+  }
+}
+
+
+
+.perks-hero-top {
+  color: #fff;
+}
+
+.perks-hero-top .perks-brand {
+  color: #fff;
+}
+
+.perks-hero-top .perks-brand span {
+  color: #f1d1bd;
+}
+
+.perks-hero-copy h1,
+.perks-hero-copy p {
+  color: #fff;
+}
+
+.perks-neucoins-box {
+  background: rgba(255, 255, 255, 0.20);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+
+.perks-neucoins-box span,
+.perks-neucoins-box strong {
+  color: #fff;
+}
+
+.perks-shop-button {
+  background: #55332c;
+  color: #fff;
+}
+
+.perks-tier-labels {
+  color: #fff;
+}
+
+.perks-tier-line {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.perks-card-art {
+  background:
+    radial-gradient(circle at 75% 25%, rgba(255,255,255,.3), transparent 35%),
+    linear-gradient(135deg, #74483f, #c18c79, #704238);
+  color: #30201c;
+  box-shadow: 0 12px 25px rgba(40, 20, 15, 0.3);
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+/* FORCE BRONZE CLiQ PERKS HERO THEME */
+.perks-page .perks-hero {
+  background: linear-gradient(
+    120deg,
+    #704238 0%,
+    #a87565 50%,
+    #704238 100%
+  ) !important;
+  color: #ffffff !important;
+  border-radius: 14px !important;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(70, 35, 25, 0.2);
+}
+
+.perks-page .perks-hero * {
+  color: #ffffff;
+}
+
+.perks-page .perks-card-art {
+  background: linear-gradient(
+    135deg,
+    #704238,
+    #c18c79,
+    #704238
+  ) !important;
+  color: #ffffff !important;
+}
+
+.perks-page .perks-shop-button {
+  background: #55332c !important;
+  color: #ffffff !important;
+}
+
+.perks-page .perks-neucoins-box {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+
+
+
+/* ALIGN WITH NAVBAR (left + right) */
+html body .perks-page {
+  padding-left: var(--page-gutter, 44px) !important;
+  padding-right: var(--page-gutter, 44px) !important;
+}
+
+html body .perks-page .perks-layout {
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}

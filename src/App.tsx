@@ -244,7 +244,13 @@ import CliqContactPage from "./pages/CliqContactPage";
 import CliqAboutPage from "./pages/CliqAboutPage";
 import CliqGiftTermsPage from "./pages/CliqGiftTermsPage";
 import CliqCarePage from "./pages/CliqCarePage";
-
+import CliqCashPage from "./pages/CliqCashPage";
+import CliqPerksPage from "./pages/CliqPerksPage";
+import PaymentDetailsPage from "./pages/PaymentDetailsPage";
+import AlertsCouponsPage from "./pages/AlertsCouponsPage";
+import ManageNotificationsPage from "./pages/ManageNotificationsPage";
+import UpdateProfilePage from "./pages/UpdateProfilePage";
+import MyAccountPage from "./pages/MyAccountPage";
 import {
   Link,
   NavLink,
@@ -278,6 +284,7 @@ import { DashboardPage } from "./pages/DashboardPage";
 import { ProfilePage } from "./pages/ProfilePage";
 import { ItemPage } from "./pages/ItemPage";
 import { LoginPage } from "./pages/LoginPage";
+import { AdminLoginPage } from "./pages/AdminLoginPage";
 import { OrderDetailPage } from "./pages/OrderDetailPage";
 import { OrdersPage } from "./pages/OrdersPage";
 import { UserRegistrationPage } from "./pages/UserRegistrationPage";
@@ -542,13 +549,33 @@ export default function App() {
             path="/addresses/:addressId/edit"
             element={<AddressFormPage />}
           />
-
+     <Route
+  path="/my-account/cliq-cash"
+  element={<CliqCashPage />}
+/>
+<Route
+  path="/my-account/cliq-perks/homepage"
+  element={<CliqPerksPage />}
+/>
+<Route
+  path="/my-account/payment-details"
+  element={<PaymentDetailsPage />}
+/>
+<Route
+  path="/my-account/alerts"
+  element={<AlertsCouponsPage />}
+/>
+<Route
+  path="/my-account/update-profile"
+  element={<UpdateProfilePage />}
+/>
+<Route path="/my-account" element={<MyAccountPage />} />
           {/* LOGIN AND REGISTRATION */}
 
           <Route path="/react/login" element={<LoginPage />} />
           <Route path="/store/login" element={<LoginPage />} />
           <Route path="/login" element={<LoginPage />} />
-
+          <Route path="/admin/login" element={<AdminLoginPage />} />
           <Route path="/register" element={<UserRegistrationPage />} />
           <Route path="/register/user" element={<UserRegistrationPage />} />
           <Route path="/store/register" element={<UserRegistrationPage />} />
@@ -557,6 +584,14 @@ export default function App() {
 
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/profile" element={<ProfilePage />} />
+          <Route
+  path="/my-account/update-profile"
+  element={<ProfilePage />}
+/>
+          <Route
+  path="/my-account/notifications"
+  element={<ManageNotificationsPage />}
+/>
 
           {/* CUSTOMER SUPPORT */}
 

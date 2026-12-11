@@ -204,8 +204,9 @@
 // }
 
 
+// import "../styles/corporate-gift-card.css";
+import { useState } from "react";
 import "../styles/corporate-gift-card.css";
-
 import {
   Award,
   ChartNoAxesCombined,
@@ -253,6 +254,7 @@ const brands = [
 ];
 
 export default function CorporateGiftCardPage() {
+  const [contactOpen, setContactOpen] = useState(false);
   return (
     <main className="corporate-gift-page">
 
@@ -360,13 +362,13 @@ export default function CorporateGiftCardPage() {
 
           </div>
 
-          <a
-            href="/contact-us"
-            className="corporate-contact-button"
-          >
-            Contact Us
-          </a>
-
+          <button
+  type="button"
+  className="corporate-contact-button"
+  onClick={() => setContactOpen(true)}
+>
+  Contact Us
+</button>
         </div>
 
       </section>
@@ -454,7 +456,62 @@ export default function CorporateGiftCardPage() {
         </div>
 
       </section>
+      {/* CORPORATE GIFT CARD ENQUIRY POPUP */}
+{contactOpen && (
+  <div
+    className="corporate-enquiry-overlay"
+    onClick={() => setContactOpen(false)}
+  >
+    <div
+      className="corporate-enquiry-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="corporate-enquiry-title"
+      onClick={(event) => event.stopPropagation()}
+    >
+      <button
+        type="button"
+        className="corporate-enquiry-close"
+        onClick={() => setContactOpen(false)}
+        aria-label="Close popup"
+      >
+        ×
+      </button>
 
+      <h2 id="corporate-enquiry-title">
+        Corporate Gift Card Enquiry
+      </h2>
+
+      <form
+        className="corporate-enquiry-form"
+        onSubmit={(event) => {
+          event.preventDefault();
+          alert("Your enquiry form has been submitted.");
+          setContactOpen(false);
+        }}
+      >
+        <input type="text" placeholder="Name" required />
+        <input type="text" placeholder="Company Name" required />
+        <input type="email" placeholder="Corporate Email" required />
+
+        <div className="corporate-enquiry-phone">
+          <span>+91</span>
+          <input
+            type="tel"
+            placeholder="Mobile Number"
+            pattern="[0-9]{10}"
+            maxLength={10}
+            required
+          />
+        </div>
+
+        <button type="submit">
+          Submit
+        </button>
+      </form>
+    </div>
+  </div>
+)}
     </main>
   );
 }

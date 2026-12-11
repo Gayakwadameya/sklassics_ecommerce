@@ -1,0 +1,530 @@
+
+.my-account-page {
+  min-height: 75vh;
+  padding: 45px 24px 70px;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.my-account-layout {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 255px minmax(0, 1fr) 260px;
+  gap: 24px;
+  align-items: start;
+}
+
+/* LEFT SIDEBAR */
+.my-account-sidebar,
+.my-account-profile-card,
+.my-account-membership,
+.my-account-section {
+  background: #fff;
+  border-radius: 7px;
+}
+
+.my-account-sidebar {
+  position: sticky;
+  top: 110px;
+  align-self: start;
+  height: fit-content;
+  overflow: visible;
+}
+
+.my-account-sidebar h3 {
+  margin: 0;
+  padding: 25px 24px;
+  font-size: 17px;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+}
+
+.my-account-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 12px;
+}
+
+.my-account-sidebar nav a {
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 12px 13px;
+  color: #555;
+  text-decoration: none;
+  font-size: 13px;
+  border-radius: 4px;
+  transition: background .2s, color .2s;
+}
+
+.my-account-sidebar nav a:hover {
+  background: #f7f3ed;
+  color: #ad7b35;
+}
+
+.my-account-sidebar nav a span {
+  flex: 1;
+}
+
+/* CENTRE */
+.my-account-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.my-account-welcome {
+  background: #fff;
+  padding: 30px;
+  border-radius: 7px;
+  border-left: 4px solid #ad7b35;
+}
+
+.my-account-welcome > span {
+  color: #ad7b35;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.my-account-welcome h1 {
+  margin: 12px 0 7px;
+  font-size: 27px;
+  font-weight: 600;
+  color: #222;
+}
+
+.my-account-welcome p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
+
+/* QUICK LINKS */
+.my-account-quick-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.my-account-quick-links a {
+  position: relative;
+  min-height: 125px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  background: #fff;
+  border-radius: 7px;
+  text-decoration: none;
+  color: #444;
+  transition: transform .2s, box-shadow .2s;
+}
+
+.my-account-quick-links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(0,0,0,.07);
+}
+
+.my-account-quick-links a > svg:first-child {
+  color: #ad7b35;
+}
+
+.my-account-quick-links a strong {
+  font-size: 14px;
+}
+
+.my-account-quick-links a span {
+  font-size: 12px;
+  color: #888;
+}
+
+.my-account-quick-links a > svg:last-child {
+  position: absolute;
+  right: 17px;
+  top: 20px;
+  color: #999;
+}
+
+/* SECTIONS */
+.my-account-section {
+  padding: 25px;
+}
+
+.my-account-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.my-account-section-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.my-account-section-heading a {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #ad7b35;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.my-account-empty-orders {
+  padding: 35px 15px;
+  text-align: center;
+  border: 1px solid #eee;
+  border-radius: 6px;
+}
+
+.my-account-empty-orders > svg {
+  color: #ad7b35;
+}
+
+.my-account-empty-orders h3 {
+  margin: 14px 0 7px;
+  font-size: 16px;
+}
+
+.my-account-empty-orders p {
+  color: #888;
+  font-size: 13px;
+}
+
+.my-account-empty-orders a {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 11px 24px;
+  background: #ad7b35;
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: .5px;
+  border-radius: 3px;
+}
+
+.my-account-help {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.my-account-help > svg {
+  color: #ad7b35;
+  flex-shrink: 0;
+}
+
+.my-account-help h3 {
+  margin: 0 0 5px;
+  font-size: 14px;
+}
+
+.my-account-help p {
+  margin: 0;
+  font-size: 12px;
+  color: #888;
+}
+
+.my-account-help a {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  color: #ad7b35;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+/* RIGHT COLUMN */
+.my-account-right {
+  position: sticky;
+  top: 110px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: fit-content;
+  overflow: visible;
+}
+
+.my-account-profile-card {
+  padding: 27px 20px;
+  text-align: center;
+}
+
+.my-account-avatar {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 13px;
+  border-radius: 50%;
+  background: #eee5d9;
+  color: #956a35;
+  font-size: 27px;
+  font-weight: 600;
+}
+
+.my-account-profile-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.my-account-profile-card p {
+  margin: 5px 0;
+  font-size: 12px;
+  color: #888;
+  overflow-wrap: anywhere;
+}
+
+.my-account-profile-card > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 17px;
+  color: #ad7b35;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* MEMBERSHIP */
+.my-account-membership {
+  padding: 22px 18px;
+  background: linear-gradient(145deg, #f0dfc9, #d6b58f);
+  color: #533b27;
+}
+
+.my-account-member-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.my-account-member-heading > div {
+  flex: 1;
+}
+
+.my-account-member-heading span {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.my-account-member-heading h3 {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+.my-account-coins {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 20px 0;
+  margin-top: 18px;
+  border-top: 1px solid rgba(83,59,39,.2);
+}
+
+.my-account-coins span {
+  display: block;
+  font-size: 11px;
+}
+
+.my-account-coins strong {
+  display: block;
+  margin-top: 5px;
+  font-size: 21px;
+}
+
+.my-account-membership > a {
+  display: block;
+  padding: 11px;
+  text-align: center;
+  background: #fff;
+  color: #76502c;
+  border-radius: 3px;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .5px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1050px) {
+  .my-account-layout {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .my-account-right {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .my-account-page {
+    padding: 20px 12px 40px;
+  }
+
+  .my-account-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .my-account-right {
+    grid-column: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .my-account-quick-links {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .my-account-help {
+    flex-wrap: wrap;
+  }
+}
+
+
+
+/* ALIGN WITH NAVBAR (left + right) */
+html body .my-account-page {
+  padding-left: var(--page-gutter, 44px) !important;
+  padding-right: var(--page-gutter, 44px) !important;
+}
+
+html body .my-account-page .my-account-layout {
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* MY ACCOUNT — MOBILE LAYOUT (phones + small tablets) */
+@media (max-width: 800px) {
+
+  html body .my-account-page {
+    padding: 14px var(--page-gutter, 16px) 32px !important;
+  }
+
+  /* One simple column, no grid overlap */
+  html body .my-account-page .my-account-layout {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  html body .my-account-page .my-account-sidebar,
+  html body .my-account-page .my-account-main,
+  html body .my-account-page .my-account-right {
+    position: static !important;
+    top: auto !important;
+    transform: none !important;
+    grid-column: auto !important;
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Order on phones: account overview, profile, then the full menu */
+  html body .my-account-page .my-account-main    { order: 1 !important; }
+  html body .my-account-page .my-account-right   { order: 2 !important; display: flex !important; flex-direction: column !important; gap: 12px !important; }
+  html body .my-account-page .my-account-sidebar { order: 3 !important; }
+
+  /* Welcome card */
+  html body .my-account-page .my-account-welcome {
+    padding: 18px 16px !important;
+  }
+  html body .my-account-page .my-account-welcome h1 {
+    margin: 8px 0 4px !important;
+    font-size: 22px !important;
+  }
+  html body .my-account-page .my-account-welcome p {
+    font-size: 13px !important;
+  }
+
+  /* Quick links: 2 x 2 tiles */
+  html body .my-account-page .my-account-quick-links {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  html body .my-account-page .my-account-quick-links a {
+    min-height: 108px !important;
+    padding: 14px !important;
+    gap: 6px !important;
+  }
+  html body .my-account-page .my-account-quick-links a strong {
+    font-size: 13px !important;
+  }
+  html body .my-account-page .my-account-quick-links a span {
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+  }
+  html body .my-account-page .my-account-quick-links a > svg:last-child {
+    right: 10px !important;
+    top: 14px !important;
+  }
+
+  /* Recent orders and help */
+  html body .my-account-page .my-account-section {
+    padding: 16px !important;
+  }
+  html body .my-account-page .my-account-empty-orders {
+    padding: 24px 12px !important;
+  }
+  html body .my-account-page .my-account-help {
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+  html body .my-account-page .my-account-help a {
+    margin-left: 0 !important;
+  }
+
+  /* Menu list: compact 2-column grid instead of a long tall list */
+  html body .my-account-page .my-account-sidebar h3 {
+    padding: 16px !important;
+    font-size: 16px !important;
+  }
+  html body .my-account-page .my-account-sidebar nav {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    padding: 10px !important;
+  }
+  html body .my-account-page .my-account-sidebar nav a {
+    min-height: 46px !important;
+    padding: 8px 10px !important;
+    gap: 8px !important;
+    font-size: 12px !important;
+  }
+  html body .my-account-page .my-account-sidebar nav a > svg:last-child {
+    display: none !important;
+  }
+
+  /* Profile + membership cards */
+  html body .my-account-page .my-account-profile-card {
+    padding: 20px 16px !important;
+  }
+  html body .my-account-page .my-account-membership {
+    padding: 16px !important;
+  }
+}
+
+/* Very small phones: menu becomes one column */
+@media (max-width: 380px) {
+  html body .my-account-page .my-account-sidebar nav {
+    grid-template-columns: 1fr !important;
+  }
+}

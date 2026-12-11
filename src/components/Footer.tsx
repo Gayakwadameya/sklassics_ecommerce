@@ -113,7 +113,7 @@ export default function Footer() {
 
         {/* About */}
         <div className="rv-footer-column">
-          <h3>About Rudraamshika</h3>
+          <h3>About Us</h3>
           <Link to="/about-us">About Us</Link>
           <Link to="/privacy-policy">Privacy Policy</Link>
           <Link to="/terms-conditions">Terms & Conditions</Link>
@@ -124,7 +124,7 @@ export default function Footer() {
 
       {/* Bottom strip */}
       <div className="rv-footer-bottom">
-        <p>© {new Date().getFullYear()} Rudraamshika. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Tata CliQ. All rights reserved.</p>
         <span>Designed for a better shopping experience.</span>
       </div>
     </footer>

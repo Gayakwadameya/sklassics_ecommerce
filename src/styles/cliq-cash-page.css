@@ -1,0 +1,624 @@
+
+.cliq-account-page {
+  min-height: 75vh;
+  padding: 55px 24px 70px;
+  background: #eeeeee;
+  color: #333;
+}
+
+.cliq-reference-layout {
+  max-width: 1350px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 267px minmax(0, 1fr) 263px;
+  gap: 25px;
+  align-items: start;
+}
+
+/* LEFT MENU */
+
+.cliq-reference-sidebar,
+.cliq-reference-card,
+.cliq-profile-card,
+.cliq-rewards-card {
+  background: #fff;
+  border-radius: 7px;
+}
+
+.cliq-reference-sidebar {
+  overflow: visible !important;
+  height: auto;
+  min-height: 0;
+}
+
+.cliq-reference-menu-heading {
+  padding: 27px 27px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.cliq-reference-menu {
+  display: flex !important;
+  flex-direction: column !important;
+  padding: 10px 12px 16px;
+  width: 100%;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.cliq-reference-menu a {
+  min-height: 67px;
+  padding: 12px 18px;
+  display: flex !important;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  border-radius: 4px;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.cliq-reference-menu a {
+  min-height: 67px;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  border-radius: 4px;
+  transition: 0.2s ease;
+}
+
+.cliq-reference-menu a svg {
+  flex-shrink: 0;
+  color: #777;
+}
+
+.cliq-reference-menu a:hover {
+  background: #faf6f5;
+  color: #e91e63;
+}
+
+.cliq-reference-menu a.active {
+  color: #ed145b;
+  font-weight: 600;
+}
+
+.cliq-reference-menu a.active svg {
+  color: #ed145b;
+}
+
+/* CENTRE COLUMN */
+
+.cliq-reference-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* WALLET BANNER */
+
+.cliq-reference-wallet {
+  min-height: 183px;
+  padding: 26px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 7px;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  gap: 28px;
+}
+
+.cliq-reference-wallet-left,
+.cliq-reference-wallet-right {
+  position: relative;
+  z-index: 1;
+}
+
+.cliq-reference-wallet-left h2 {
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 21px;
+  color: #202020;
+}
+
+.cliq-reference-wallet-left p {
+  font-size: 14px;
+  margin: 0 0 10px;
+  color: #555;
+}
+
+.cliq-reference-wallet-left strong {
+  font-size: 23px;
+  color: #111;
+  font-weight: 600;
+}
+
+.cliq-reference-wallet-divider {
+  width: 1px;
+  height: 65px;
+  background: #e7e7e7;
+}
+
+.cliq-reference-wallet-right p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #999;
+  margin: 0 0 4px;
+}
+
+.cliq-reference-wallet-right a {
+  color: #ed145b;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cliq-wallet-decoration {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cliq-decoration-one {
+  width: 220px;
+  height: 220px;
+  background: #f0f3fc;
+  right: -65px;
+  top: 18px;
+}
+
+.cliq-decoration-two {
+  width: 85px;
+  height: 85px;
+  background: #fff2f7;
+  left: -30px;
+  bottom: -50px;
+}
+
+.cliq-decoration-three {
+  width: 18px;
+  height: 18px;
+  background: #ffdce9;
+  left: 28%;
+  top: 60px;
+}
+
+/* GIFT CARDS */
+
+.cliq-reference-card {
+  padding: 25px 27px;
+}
+
+.cliq-reference-card > h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin: 0 0 12px;
+}
+
+.cliq-gift-row {
+  min-height: 94px;
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid #e7e7e7;
+  padding: 13px 0;
+}
+
+.cliq-gift-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: #ed145b;
+  padding-left: 3px;
+}
+
+.cliq-gift-description h3 {
+  margin: 0 0 3px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #222;
+}
+
+.cliq-gift-description p {
+  margin: 0;
+  font-size: 12px;
+  color: #777;
+}
+
+.cliq-outline-button {
+  border: 1px solid #555;
+  border-radius: 25px;
+  padding: 9px 23px;
+  min-width: 145px;
+  text-align: center;
+  color: #555;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.cliq-outline-button:hover {
+  background: #222;
+  color: #fff;
+}
+
+/* ADVANTAGE */
+
+.cliq-advantage-card {
+  padding-bottom: 28px;
+}
+
+.cliq-advantage-card > h2 {
+  margin-bottom: 25px;
+}
+
+.cliq-advantage-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.cliq-advantage-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  color: #777;
+  text-align: center;
+  min-height: 80px;
+  border-right: 1px dashed #e4e4e4;
+}
+
+.cliq-advantage-item:last-child {
+  border-right: none;
+}
+
+.cliq-advantage-item svg {
+  color: #555;
+}
+
+.cliq-advantage-item span {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* NOTE */
+
+.cliq-reference-note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 17px;
+  background: #fff;
+  border-radius: 7px;
+  color: #777;
+}
+
+.cliq-reference-note svg {
+  flex-shrink: 0;
+  color: #ed145b;
+}
+
+.cliq-reference-note h3 {
+  margin: 0 0 5px;
+  font-size: 13px;
+  color: #333;
+}
+
+.cliq-reference-note p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #777;
+}
+
+/* RIGHT COLUMN */
+
+.cliq-reference-right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.cliq-profile-card {
+  padding: 30px 17px 25px;
+  text-align: center;
+}
+
+.cliq-profile-avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  background: #b34cc0;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.cliq-profile-card h3 {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: #222;
+  overflow-wrap: anywhere;
+}
+
+.cliq-profile-coins {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 17px;
+  color: #222;
+}
+
+.cliq-profile-coins span {
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.cliq-profile-email,
+.cliq-profile-phone {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #555;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* REWARDS CARD */
+
+.cliq-rewards-card {
+  padding: 18px 20px;
+}
+
+.cliq-membership-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid #eee;
+}
+
+.cliq-bronze-icon {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  color: #fff;
+  background: linear-gradient(135deg, #7d4537, #d3a28c);
+}
+
+.cliq-membership-row div:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+}
+
+.cliq-membership-row h3 {
+  margin: 0;
+  font-size: 13px;
+  color: #333;
+}
+
+.cliq-membership-row p {
+  margin: 4px 0 0;
+  color: #888;
+  font-size: 11px;
+}
+
+.cliq-membership-row > svg {
+  color: #777;
+}
+
+.cliq-neucoins-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 17px;
+}
+
+.cliq-neucoin-icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ddd;
+  border-radius: 50%;
+  color: #ed145b;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.cliq-neucoins-row p {
+  margin: 0 0 3px;
+  color: #555;
+  font-size: 12px;
+}
+
+.cliq-neucoins-row strong {
+  font-size: 14px;
+  color: #222;
+}
+
+.cliq-reference-support {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 15px;
+  background: #fff;
+  border-radius: 7px;
+  color: #555;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.cliq-reference-support svg:last-child {
+  margin-left: auto;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .cliq-reference-layout {
+    grid-template-columns: 225px minmax(0, 1fr);
+  }
+
+  .cliq-reference-right {
+    grid-column: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cliq-reference-support {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .cliq-account-page {
+    padding: 25px 13px 45px;
+  }
+
+  .cliq-reference-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cliq-reference-right {
+    grid-column: auto;
+    display: flex;
+  }
+
+  .cliq-reference-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cliq-reference-menu a {
+    min-height: 55px;
+    padding: 10px;
+    font-size: 12px;
+    gap: 9px;
+  }
+
+  .cliq-reference-wallet {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .cliq-reference-wallet-divider {
+    width: 100%;
+    height: 1px;
+  }
+
+  .cliq-gift-row {
+    grid-template-columns: 45px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .cliq-outline-button {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .cliq-advantage-grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 22px;
+  }
+
+  .cliq-advantage-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .cliq-profile-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .cliq-reference-menu {
+    grid-template-columns: 1fr;
+  }
+
+  .cliq-reference-card {
+    padding: 20px 16px;
+  }
+
+  .cliq-reference-wallet {
+    padding: 21px;
+  }
+
+  .cliq-gift-description h3 {
+    font-size: 13px;
+  }
+}
+
+
+/* Fix CLiQ Cash left account menu */
+.cliq-reference-sidebar {
+  display: flex !important;
+  flex-direction: column;
+  background: #ffffff !important;
+  min-height: 650px;
+  height: auto;
+  overflow: visible !important;
+}
+
+.cliq-reference-menu {
+  display: flex !important;
+  flex-direction: column;
+  width: 100%;
+  padding: 12px 0;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.cliq-reference-menu a {
+  display: flex !important;
+  align-items: center;
+  gap: 18px;
+  min-height: 68px;
+  padding: 15px 24px;
+  color: #555555 !important;
+  text-decoration: none;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.cliq-reference-menu a.active {
+  color: #b1843e !important;
+}
+
+.cliq-reference-menu a svg {
+  flex-shrink: 0;
+}
+
+
+
+/* ALIGN WITH NAVBAR (left + right) */
+html body .cliq-account-page {
+  padding-left: var(--page-gutter, 44px) !important;
+  padding-right: var(--page-gutter, 44px) !important;
+}
+
+html body .cliq-account-page .cliq-reference-layout {
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}

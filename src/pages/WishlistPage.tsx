@@ -146,16 +146,16 @@ export function WishlistPage() {
       </div>
 
       <style>{`
-        .wishlist-page {
-          min-height: 65vh;
-          padding: 40px 4%;
-          background: #fbf8f3;
-        }
+ .wishlist-page {
+  min-height: 65vh;
+  padding: 40px var(--page-gutter, 44px);
+  background: #fbf8f3;
+}
 
-        .wishlist-container {
-          max-width: 1400px;
-          margin: 0 auto;
-        }
+       .wishlist-container {
+  max-width: none;
+  margin: 0;
+}
 
         .wishlist-heading {
           margin-bottom: 30px;
@@ -232,21 +232,24 @@ export function WishlistPage() {
         }
 
         .wishlist-actions a,
-        .wishlist-actions button {
-          border: 0;
-          border-radius: 5px;
-          padding: 10px 12px;
-          background: #66545e;
-          color: #fff;
-          text-decoration: none;
-          cursor: pointer;
-          font-size: 13px;
-        }
+.wishlist-actions button {
+  border: 1px solid #D5A62E;
+  border-radius: 6px;
+  padding: 10px 12px;
+  background: #D5A62E;
+  color: #30251D;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
 
         .wishlist-actions button {
-          background: #eee9e8;
-          color: #641e2b;
-        }
+  background: #806044;
+  border-color: #806044;
+  color: #ffffff;
+}
 
         .wishlist-empty {
           padding: 65px 20px;
@@ -290,6 +293,26 @@ export function WishlistPage() {
             text-align: center;
           }
         }
+          .wishlist-actions button:hover {
+  background: #684B35;
+  border-color: #684B35;
+}
+         <div className="wishlist-actions">
+  <Link
+    to={productDetailHref(item.id)}
+    className="wishlist-view-button"
+  >
+    View Product
+  </Link>
+
+  <button
+    type="button"
+    className="wishlist-remove-button"
+    onClick={() => removeFromWishlist(String(item.id))}
+  >
+    Remove
+  </button>
+</div>
       `}</style>
     </main>
   );

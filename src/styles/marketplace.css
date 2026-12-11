@@ -46,3 +46,16 @@
 .market-amazon-card .market-product-stock{margin-bottom:2px}
 
 .market-tile-add{display:block;width:100%;border:1px solid #dfac2b;background:#ffd95f;color:#17222d;border-radius:25px;padding:11px;margin-top:10px;cursor:pointer;font-weight:700;min-height:41px}.market-tile-add:hover{background:#ffcd33}.market-tile-add:disabled{cursor:not-allowed;background:#e6e6e6;color:#7d8389}.market-tile-qty{display:flex;justify-content:space-between;align-items:center;border:1px solid #dd9b2d;border-radius:24px;min-height:42px;margin-top:10px;background:#fff6df}.market-tile-qty button{border:0;color:#182638;background:transparent;font-size:22px;font-weight:700;cursor:pointer;min-width:48px;min-height:41px}.market-tile-qty button:disabled{opacity:.3;cursor:default}.market-tile-error{display:block;color:#a82122;margin:8px 0}.market-card-detail-link{margin-top:8px;display:inline-block}.admin-tracking{padding:12px;background:#f5f7fb;border-radius:9px;border:1px solid #dbe3ea;margin:14px 0}.admin-tracking ol{margin:8px 0;padding-left:20px}.admin-tracking li{padding:3px}.admin-eta-label{display:flex;flex-direction:column;font-size:12px;font-weight:650}.admin-eta-label input{padding:8px;border:1px solid #c8d0d8;border-radius:7px}
+
+
+
+/* ALIGN GUEST CART WITH NAVBAR (left + right) */
+html body .market-cart {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: var(--page-gutter, 44px) !important;
+  padding-right: var(--page-gutter, 44px) !important;
+  box-sizing: border-box !important;
+}

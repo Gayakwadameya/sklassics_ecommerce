@@ -659,3 +659,149 @@
   font-size: 16px;
   cursor: pointer;
 }
+
+
+.cliq-care-layout {
+  display: grid;
+  grid-template-columns: 410px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-top: 80px;
+}
+
+.cliq-care-sidebar,
+.cliq-care-main {
+  margin-top: 0 !important;
+  align-self: start;
+}
+
+
+/* Reduce navbar-to-card spacing for BOTH panels */
+.cliq-care-layout {
+  margin-top: 15px !important;
+  padding-top: 0 !important;
+}
+
+.cliq-care-sidebar,
+.cliq-care-main {
+  margin-top: 0 !important;
+  align-self: start;
+}
+
+
+/* FIX: ALIGN BOTH CLiQ CARE CARDS AT THE SAME TOP */
+.cliq-care-layout {
+  display: grid !important;
+  grid-template-columns: 410px minmax(0, 1fr);
+  align-items: start !important;
+  gap: 10px !important;
+  margin-top: 15px !important;
+  padding-top: 0 !important;
+}
+
+.cliq-care-sidebar,
+.cliq-care-main {
+  position: relative !important;
+  top: 0 !important;
+  transform: none !important;
+  margin-top: 0 !important;
+  align-self: start !important;
+}
+
+
+/* Keep the help topics sidebar visible while scrolling */
+.cliq-care-sidebar {
+  position: sticky !important;
+  top: 120px !important;
+  align-self: start !important;
+  height: fit-content !important;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+}
+
+
+
+/* ALIGN CLiQ CARE WITH NAVBAR (left + right) */
+.cliq-care-page {
+  --care-gutter: var(--page-gutter, 44px);   /* same value the navbar uses */
+  padding-left: var(--care-gutter) !important;
+  padding-right: var(--care-gutter) !important;
+}
+
+.cliq-care-page .cliq-care-layout {
+  width: 100% !important;
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* =====================================================================
+   MOBILE ONLY FIX (desktop is not affected)
+===================================================================== */
+@media (max-width: 800px) {
+  html body .cliq-care-page {
+    padding: 12px 15px 40px !important; /* same 15px as the mobile navbar */
+    overflow-x: hidden;
+  }
+
+  html body .cliq-care-page .cliq-care-layout {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 14px !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  /* Sidebar becomes a normal block so it no longer covers the FAQ panel */
+  html body .cliq-care-page .cliq-care-sidebar {
+    position: static !important;
+    top: auto !important;
+    z-index: auto;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    padding: 20px;
+  }
+
+  html body .cliq-care-page .cliq-care-topic-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  html body .cliq-care-page .cliq-care-topic {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 14px;
+    position: relative;
+    z-index: 1;
+    pointer-events: auto;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html body .cliq-care-page .cliq-care-topic strong { font-size: 15px; }
+  html body .cliq-care-page .cliq-care-topic small  { font-size: 12px; max-width: none; }
+
+  html body .cliq-care-page .cliq-care-issue-card,
+  html body .cliq-care-page .cliq-care-faq-question {
+    position: relative;
+    z-index: 1;
+    pointer-events: auto;
+    touch-action: manipulation;
+  }
+
+  /* After picking a topic, show only the FAQ panel (it has a Back button) */
+  html body .cliq-care-page .cliq-care-layout.has-topic .cliq-care-sidebar {
+    display: none;
+  }
+
+  html body .cliq-care-page .cliq-care-faq-panel {
+    scroll-margin-top: 90px;
+  }
+
+  html body .cliq-care-page .cliq-care-helpful {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

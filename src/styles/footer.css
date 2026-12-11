@@ -141,3 +141,180 @@
     padding: 18px;
   }
 }
+
+
+
+
+
+
+
+
+/* =================================
+   RUDRAAMSHIKA PREMIUM FOOTER
+   Left/right edges = navbar logo edges (shared --page-gutter)
+================================= */
+
+.rv-footer {
+  --footer-gutter: var(--page-gutter, 44px); /* same value the navbar uses */
+  width: 100%;
+  background: #171717;
+  color: #ffffff;
+  font-family: inherit;
+  border-top: 3px solid #c6a15b;
+}
+
+.rv-footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1.2fr;
+  gap: 55px;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 55px var(--footer-gutter) 45px;
+  box-sizing: border-box;
+}
+
+/* BRAND */
+
+.rv-footer-brand {
+  max-width: 350px;
+}
+
+.rv-footer-logo {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 27px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.rv-footer-logo span {
+  color: #d8b76e;
+}
+
+.rv-footer-brand p {
+  margin: 18px 0;
+  color: #c4c4c4;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.rv-footer-social {
+  display: flex;
+  gap: 20px;
+  margin-top: 22px;
+}
+
+.rv-footer-social a {
+  color: #d8b76e;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color .2s ease;
+}
+
+.rv-footer-social a:hover {
+  color: #ffffff;
+}
+
+/* FOOTER COLUMNS */
+
+.rv-footer-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.rv-footer-column h3 {
+  margin: 3px 0 8px;
+  color: #e2c47f;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.rv-footer-column a {
+  color: #d1d1d1;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color .2s ease, padding .2s ease;
+}
+
+.rv-footer-column a:hover {
+  color: #e2c47f;
+  padding-left: 4px;
+}
+
+/* COPYRIGHT STRIP */
+
+.rv-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  padding: 19px var(--footer-gutter);
+  box-sizing: border-box;
+  background: #101010;
+  border-top: 1px solid #393939;
+}
+
+.rv-footer-bottom p,
+.rv-footer-bottom span {
+  margin: 0;
+  color: #bdbdbd;
+  font-size: 12px;
+}
+
+/* RESPONSIVE (side space always stays --footer-gutter) */
+
+@media (max-width: 900px) {
+  .rv-footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 40px var(--footer-gutter);
+  }
+}
+
+@media (max-width: 550px) {
+  .rv-footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 20px;
+    padding: 35px var(--footer-gutter);
+  }
+
+  .rv-footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .rv-footer-logo {
+    font-size: 23px;
+  }
+
+  .rv-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    padding: 18px var(--footer-gutter);
+  }
+}
+
+
+/* RIGHT EDGE = NAVBAR RIGHT EDGE (desktop) */
+@media (min-width: 901px) {
+  .rv-footer-main {
+    /* last column is only as wide as its text, so its right side touches the gutter */
+    grid-template-columns: 1.5fr 1fr 1.2fr auto;
+  }
+
+  .rv-footer-main > .rv-footer-column:last-child {
+    justify-self: end;
+  }
+}
+
+/* Bottom strip: text ends on the same right line */
+.rv-footer-bottom {
+  padding-right: var(--footer-gutter);
+}
+.rv-footer-bottom span {
+  text-align: right;
+}

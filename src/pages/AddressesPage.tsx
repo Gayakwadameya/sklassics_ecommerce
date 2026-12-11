@@ -1053,6 +1053,10 @@ const ADDRESSES_PAGE_STYLES = `
     margin-right: 0;
   }
 
+    /* ALIGN WITH NAVBAR (left + right) */
+  html body .react-addresses-page {
+    --addresses-page-gutter: var(--page-gutter, 44px) !important;
+  }
 `;
 
 interface NavigationState {

@@ -9,3 +9,95 @@
 .ec-recommendations{margin-top:35px;border-top:1px solid #d5d9d9;padding-top:15px}.ec-related-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}.ec-related-heading h2{font-size:20px;margin:0 0 16px}.ec-related-heading button{border:1px solid #b5bdc3;border-radius:6px;background:#fff;font-size:25px;width:35px;height:34px;cursor:pointer;margin-left:8px}.ec-related-scroller{display:flex;overflow-x:auto;gap:17px;scroll-snap-type:x proximity;padding:3px 0 20px}.ec-related-item{flex:0 0 175px;scroll-snap-align:start;min-width:0;color:#135f91;text-decoration:none;font-size:13px}.ec-related-image{height:170px;display:grid;place-items:center}.ec-related-image img{max-width:100%;max-height:165px;object-fit:contain}.ec-related-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;line-height:1.45;min-height:74px}.ec-related-price{font-size:19px;color:#171717;margin:7px 0}.ec-related-price span{font-size:14px;color:#bd2732}.ec-related-item small{display:block;font-size:11px;line-height:1.45;color:#53606d;margin:4px 0}
 @media(max-width:1150px){.ec-item-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ec-buy-panel{grid-column:2;position:static}.ec-item-gallery{grid-row:span 2;position:static}.ec-item-main-media{min-height:400px}}
 @media(max-width:750px){.ec-item-page{padding:12px}.ec-item-layout{grid-template-columns:1fr;gap:22px}.ec-item-gallery{grid-row:auto;display:flex;flex-direction:column-reverse;gap:6px}.ec-item-thumbs{flex-direction:row;max-height:none;padding:7px 0;overflow-x:auto}.ec-item-main-media{min-height:300px}.ec-item-main-media>img{max-height:360px}.ec-item-media-count{align-self:flex-end}.ec-buy-panel{grid-column:auto}.ec-item-info h1{font-size:22px}.ec-related-item{flex-basis:145px}.ec-related-image{height:145px}}
+
+
+
+/* Replace red accents with royal gold */
+
+/* Discount percentage */
+.ec-discount {
+  color: #D5A62E !important;
+}
+
+/* Selected colour and size options */
+.ec-item-info button,
+.ec-item-info button.selected,
+.ec-item-info button.active {
+  border-color: #D5A62E !important;
+}
+
+/* Selected option text */
+.ec-item-info button.selected,
+.ec-item-info button.active {
+  color: #A77B38 !important;
+}
+
+/* Gold accent borders */
+.ec-item-price-panel,
+.ec-about {
+  border-color: #D5A62E !important;
+}
+
+/* Add to Cart and Buy Now - Gold Theme */
+.ec-buy-panel button,
+.ec-buy-panel .ec-add-to-cart,
+.ec-buy-panel .ec-buy-now {
+  background: #D5A62E !important;
+  background-color: #D5A62E !important;
+  border: 1px solid #D5A62E !important;
+  color: #241C0B !important;
+}
+
+/* Hover effect */
+.ec-buy-panel button:hover,
+.ec-buy-panel .ec-add-to-cart:hover,
+.ec-buy-panel .ec-buy-now:hover {
+  background: #BD9020 !important;
+  border-color: #BD9020 !important;
+  color: #241C0B !important;
+}
+
+
+/* Center product details in More items to explore */
+.ec-related-item {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+}
+
+.ec-related-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.ec-related-image img {
+  display: block;
+  margin: 0 auto;
+}
+
+.ec-related-name {
+  display: block;
+  width: 100%;
+  text-align: center !important;
+}
+
+.ec-related-price,
+.ec-related-item small {
+  width: 100%;
+  text-align: center !important;
+}
+
+
+
+/* ALIGN PRODUCT PAGE WITH NAVBAR (left + right) */
+html body .ec-item-page {
+  max-width: none !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: var(--page-gutter, 44px) !important;
+  padding-right: var(--page-gutter, 44px) !important;
+  box-sizing: border-box !important;
+}

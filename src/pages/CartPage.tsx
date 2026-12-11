@@ -94,22 +94,24 @@ type DeliveryTimeSlot = "morning" | "evening";
 const CART_PAGE_STYLES = `
   @import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
   .react-cart-page {
-    --cart-olive: #33371b;
-    --cart-olive-hover: #454b24;
-    --cart-olive-soft: #eef0e6;
-    --cart-ink: #242815;
-    --cart-muted: #626856;
-    --cart-border: #d9ddcc;
-    --cart-page-gutter: clamp(10px, 2vw, 36px);
-    width: 100%;
-    padding: 32px var(--cart-page-gutter) 56px;
-    box-sizing: border-box;
-    min-width: 0;
-    overflow-x: clip;
-    background: #f7f7f2;
-    color: var(--cart-ink);
-    font-family: "Nunito", Arial, Helvetica, sans-serif;
-  }
+  --cart-olive: #806044;
+  --cart-olive-hover: #684B35;
+  --cart-olive-soft: #F1E9DC;
+  --cart-ink: #30251D;
+  --cart-muted: #75685B;
+  --cart-border: #E2D3C0;
+
+  --cart-page-gutter: clamp(10px, 2vw, 36px);
+
+  width: 100%;
+  padding: 32px var(--cart-page-gutter) 56px;
+  box-sizing: border-box;
+  min-width: 0;
+  overflow-x: clip;
+  background: #f7f7f2;
+  color: var(--cart-ink);
+  font-family: "Nunito", Arial, Helvetica, sans-serif;
+}
 
   .react-cart-page *,
   .react-cart-page *::before,
@@ -236,17 +238,17 @@ const CART_PAGE_STYLES = `
   }
 
   .cart-page-button-primary {
-    border-color: var(--cart-olive);
-    background: var(--cart-olive);
-    color: #ffffff;
-    box-shadow: 0 10px 24px rgba(51, 55, 27, 0.2);
-  }
+  border-color: #D5A62E;
+  background: #D5A62E;
+  color: #ffffff;
+  box-shadow: 0 10px 24px rgba(128, 96, 68, 0.2);
+}
 
-  .cart-page-button-primary:hover {
-    border-color: var(--cart-olive-hover);
-    background: var(--cart-olive-hover);
-    color: #ffffff;
-  }
+.cart-page-button-primary:hover {
+  border-color: #BD9020;
+  background: #BD9020;
+  color: #ffffff;
+}
 
   .cart-page-button-secondary {
     border-color: var(--cart-border);
@@ -1196,7 +1198,21 @@ const CART_PAGE_STYLES = `
     margin-left: 0;
     margin-right: 0;
   }
+    .react-cart-page .cart-page-button-primary {
+  background: #D5A62E !important;
+  border-color: #D5A62E !important;
+  color: #ffffff !important;
+  box-shadow: 0 10px 24px rgba(128, 96, 68, 0.2) !important;
+}
 
+.react-cart-page .cart-page-button-primary:hover {
+  background: #BD9020 !important;
+  border-color: #BD9020 !important;
+}
+  /* ALIGN WITH NAVBAR (left + right) */
+  html body .react-cart-page {
+    --cart-page-gutter: var(--page-gutter, 44px) !important;
+  }
 `;
 
 type ItemBusyAction =

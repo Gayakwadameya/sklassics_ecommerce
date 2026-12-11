@@ -985,6 +985,46 @@ const HOME_HERO_STYLES = String.raw`
   color: #66615A !important;
 }
 
+
+/* ALIGN CAROUSEL WITH NAVBAR (left + right) */
+html body .royal-hero.royal-hero-with-video {
+  width: calc(100% - (2 * var(--page-gutter, 44px))) !important;
+  max-width: none !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+  /* ALIGN CATEGORY IMAGES WITH NAVBAR (left + right) */
+html body .royal-home.royal-home-wide .royal-collection-grid {
+  display: grid !important;
+  grid-template-columns: repeat(6, 130px) !important;
+  justify-content: space-between !important;
+  justify-items: center !important;
+  column-gap: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+html body .royal-home.royal-home-wide .royal-collection {
+  width: 130px !important;
+}
+
+@media (max-width: 1000px) {
+  html body .royal-home.royal-home-wide .royal-collection-grid {
+    grid-template-columns: repeat(4, 130px) !important;
+  }
+}
+
+@media (max-width: 700px) {
+  html body .royal-home.royal-home-wide .royal-collection-grid {
+    grid-template-columns: repeat(3, 130px) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  html body .royal-home.royal-home-wide .royal-collection-grid {
+    grid-template-columns: repeat(2, 130px) !important;
+  }
+}
 `;
 
 export function HomeHero({

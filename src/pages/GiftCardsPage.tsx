@@ -1,16 +1,18 @@
 
-import { useState } from "react";
-import { Link } from "react-router-dom";
-import tataCliqLogo from "../assets/tata-cliq-fashion-logo.webp";
+// import { useState } from "react";
+// import { Link } from "react-router-dom";
+// import tataCliqLogo from "../assets/image.png";
+import { Link, useNavigate } from "react-router-dom";
 import "../styles/gift-cards.css";
 
-export default function GiftCardsPage() {
+// export default function GiftCardsPage() {
   // Gift Card login popup
-  const [giftLoginOpen, setGiftLoginOpen] = useState(false);
-  const [giftMobile, setGiftMobile] = useState("");
-  const [giftEmail, setGiftEmail] = useState("");
-  const [giftUseEmail, setGiftUseEmail] = useState(false);
-
+  // const [giftLoginOpen, setGiftLoginOpen] = useState(false);
+  // const [giftMobile, setGiftMobile] = useState("");
+  // const [giftEmail, setGiftEmail] = useState("");
+  // const [giftUseEmail, setGiftUseEmail] = useState(false);
+export default function GiftCardsPage() {
+  const navigate = useNavigate();
   return (
     <main className="gift-page">
 
@@ -54,18 +56,13 @@ export default function GiftCardsPage() {
             </div>
           </div>
 
-          <button
-            type="button"
-            className="gift-option-button"
-            onClick={() => {
-              setGiftMobile("");
-              setGiftEmail("");
-              setGiftUseEmail(false);
-              setGiftLoginOpen(true);
-            }}
-          >
-            Send or Redeem a Gift Card
-          </button>
+         <button
+  type="button"
+  className="gift-option-button"
+  onClick={() => navigate("/react/login?next=/profile")}
+>
+  Send or Redeem a Gift Card
+</button>
         </article>
 
         {/* CORPORATE GIFT CARD */}
@@ -150,144 +147,7 @@ export default function GiftCardsPage() {
 
       </section>
 
-      {/* GIFT CARD LOGIN POPUP */}
-      {giftLoginOpen && (
-        <div
-          className="cliq-modal-overlay"
-          onClick={() => setGiftLoginOpen(false)}
-        >
-          <div
-            className="cliq-login-modal"
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="gift-login-title"
-            onClick={(event) => event.stopPropagation()}
-          >
-
-            {/* CLOSE BUTTON */}
-            <button
-              type="button"
-              className="cliq-modal-close"
-              onClick={() => setGiftLoginOpen(false)}
-              aria-label="Close popup"
-            >
-              ×
-            </button>
-
-            {/* LOGO */}
-            <img
-              src={tataCliqLogo}
-              alt="Tata CLiQ Fashion"
-              className="cliq-modal-logo"
-            />
-
-            {/* HEADING */}
-            <h2 id="gift-login-title">
-              Please enter your mobile number
-            </h2>
-
-            {/* MOBILE LOGIN */}
-            {!giftUseEmail ? (
-              <>
-                <div className="cliq-mobile-field">
-                  <label htmlFor="gift-mobile-number">
-                    Mobile Number
-                  </label>
-
-                  <div className="cliq-mobile-input">
-                    <span className="cliq-country-code">+91</span>
-
-                    <input
-                      id="gift-mobile-number"
-                      type="tel"
-                      inputMode="numeric"
-                      value={giftMobile}
-                      onChange={(event) =>
-                        setGiftMobile(
-                          event.target.value
-                            .replace(/\D/g, "")
-                            .slice(0, 10)
-                        )
-                      }
-                      placeholder="Enter Mobile Number"
-                      maxLength={10}
-                    />
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  className="cliq-email-switch"
-                  onClick={() => setGiftUseEmail(true)}
-                >
-                  Use Email Address
-                </button>
-              </>
-            ) : (
-              <>
-                <div className="cliq-mobile-field">
-                  <label htmlFor="gift-email">
-                    Email Address
-                  </label>
-
-                  <div className="cliq-mobile-input">
-                    <input
-                      id="gift-email"
-                      type="email"
-                      value={giftEmail}
-                      onChange={(event) =>
-                        setGiftEmail(event.target.value)
-                      }
-                      placeholder="Enter Email Address"
-                    />
-                  </div>
-                </div>
-
-                <button
-                  type="button"
-                  className="cliq-email-switch"
-                  onClick={() => setGiftUseEmail(false)}
-                >
-                  Use Mobile Number
-                </button>
-              </>
-            )}
-
-            {/* LEGAL TEXT */}
-            <div className="cliq-legal-text">
-              <p>
-                This site is protected by reCAPTCHA and the Google{" "}
-                <strong>Privacy Policy</strong> and{" "}
-                <strong>Terms of Service</strong> apply.
-              </p>
-
-              <p>
-                By continuing, you agree to our{" "}
-                <strong>Terms of Use</strong> and{" "}
-                <strong>Privacy Policy</strong>.
-              </p>
-            </div>
-
-            {/* CONTINUE */}
-            <button
-              type="button"
-              className="cliq-continue-btn"
-              disabled={
-                giftUseEmail
-                  ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(giftEmail)
-                  : giftMobile.length !== 10
-              }
-              onClick={() => {
-                setGiftLoginOpen(false);
-                window.location.href = "/react/login";
-              }}
-            >
-              Continue
-            </button>
-
-          </div>
-        </div>
-      )}
+  
 
     </main>
   );

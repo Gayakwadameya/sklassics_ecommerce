@@ -2185,7 +2185,11 @@ const ORDERS_PAGE_STYLES = `
     }
 
   }
-
+    
+  /* ALIGN WITH NAVBAR (left + right) */
+  html body .react-orders-page {
+    --orders-page-gutter: var(--page-gutter, 44px) !important;
+  }
 `;
 
 
